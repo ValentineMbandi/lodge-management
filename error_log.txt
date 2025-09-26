@@ -1,0 +1,350 @@
+[2025-08-29 11:44:15] Database connection successful
+[2025-08-29 11:44:16] Raw input: {"locationUid":"16","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 11:44:16] Input received - locationUid: 16, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 11:44:16] Database error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'lodgemanagement.lodges' doesn't exist
+[2025-08-29 12:05:20] Database connection successful
+[2025-08-29 12:05:20] Table 'lodge' exists
+[2025-08-29 12:05:20] Raw input: {"locationUid":"16","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 12:05:20] Input received - locationUid: 16, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 12:05:20] Database error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'lodgemanagement.bookings' doesn't exist
+[2025-08-29 12:06:32] Database connection successful
+[2025-08-29 12:06:32] Table 'lodge' exists
+[2025-08-29 12:06:32] Raw input: {"locationUid":"16","checkIn":"2025-08-31","checkOut":"2025-09-01","guests":"1"}
+[2025-08-29 12:06:32] Input received - locationUid: 16, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 1
+[2025-08-29 12:06:32] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'l.name' in 'field list'
+[2025-08-29 12:07:17] Database connection successful
+[2025-08-29 12:07:17] Table 'lodge' exists
+[2025-08-29 12:07:17] Raw input: {"locationUid":"16","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 12:07:17] Input received - locationUid: 16, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 12:07:17] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'l.name' in 'field list'
+[2025-08-29 12:07:27] Database connection successful
+[2025-08-29 12:07:27] Table 'lodge' exists
+[2025-08-29 12:07:27] Raw input: {"locationUid":"16","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 12:07:27] Input received - locationUid: 16, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 12:07:27] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'l.name' in 'field list'
+[2025-08-29 12:08:30] Database connection successful
+[2025-08-29 12:08:30] Table 'lodge' exists
+[2025-08-29 12:08:30] Raw input: {"locationUid":"16","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 12:08:30] Input received - locationUid: 16, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 12:08:30] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'l.name' in 'field list'
+[2025-08-29 12:10:41] Database connection successful
+[2025-08-29 12:10:41] Table 'lodge' exists
+[2025-08-29 12:10:41] Raw input: {"locationUid":"16","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 12:10:41] Input received - locationUid: 16, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 12:10:41] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'l.name' in 'field list'
+[2025-08-29 12:19:20] Database connection successful
+[2025-08-29 12:19:20] Table 'lodge' exists
+[2025-08-29 12:19:20] Raw input: {"locationUid":"16","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 12:19:20] Input received - locationUid: 16, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 12:19:20] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'l.name' in 'field list'
+[2025-08-29 13:03:51] Database connection successful
+[2025-08-29 13:03:51] Table 'lodge' exists
+[2025-08-29 13:03:51] Raw input: {"locationUid":"12","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 13:03:51] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 13:03:51] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'l.name' in 'field list'
+[2025-08-29 13:04:32] Database connection successful
+[2025-08-29 13:04:32] Table 'lodge' exists
+[2025-08-29 13:04:32] Raw input: {"locationUid":"16","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 13:04:32] Input received - locationUid: 16, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 13:04:32] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'l.name' in 'field list'
+[2025-08-29 13:48:08] Database connection successful
+[2025-08-29 13:48:08] Table 'lodge' exists
+[2025-08-29 13:48:08] Raw input: {"locationUid":"12","checkIn":"2025-08-31","checkOut":"2025-08-30","guests":"1"}
+[2025-08-29 13:48:08] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-08-30, guests: 1
+[2025-08-29 13:48:08] Check-out date must be after check-in: checkIn=2025-08-31, checkOut=2025-08-30
+[2025-08-29 13:48:22] Database connection successful
+[2025-08-29 13:48:22] Table 'lodge' exists
+[2025-08-29 13:48:22] Raw input: {"locationUid":"12","checkIn":"2025-08-31","checkOut":"2025-09-01","guests":"1"}
+[2025-08-29 13:48:22] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 1
+[2025-08-29 13:48:22] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'l.name' in 'field list'
+[2025-08-29 14:27:03] Database connection successful
+[2025-08-29 14:27:03] Table 'lodge' exists
+[2025-08-29 14:27:03] Raw input: {"locationUid":"12","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 14:27:03] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 14:27:03] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'l.name' in 'field list'
+[2025-08-29 14:30:06] Database connection successful
+[2025-08-29 14:30:06] Table 'lodge' exists
+[2025-08-29 14:30:06] Table 'bookings' does not exist in database 'lodgemanagement'
+[2025-08-29 14:31:45] Database connection successful
+[2025-08-29 14:31:45] Table 'lodge' exists
+[2025-08-29 14:31:45] Table 'booking' exists
+[2025-08-29 14:31:45] Raw input: {"locationUid":"12","checkIn":"2025-08-31","checkOut":"2025-09-01","guests":"1"}
+[2025-08-29 14:31:45] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 1
+[2025-08-29 14:31:45] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.lodgeUid' in 'field list'
+[2025-08-29 14:32:38] Database connection successful
+[2025-08-29 14:32:38] Table 'lodge' exists
+[2025-08-29 14:32:38] Table 'booking' exists
+[2025-08-29 14:32:38] Raw input: {"locationUid":"12","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 14:32:38] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 14:32:38] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.lodgeUid' in 'field list'
+[2025-08-29 14:40:13] Database connection successful
+[2025-08-29 14:40:13] Table 'lodge' exists
+[2025-08-29 14:40:13] Table 'booking' exists
+[2025-08-29 14:40:13] Raw input: {"locationUid":"12","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 14:40:13] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 14:40:13] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.lodgeUid' in 'field list'
+[2025-08-29 14:42:58] Database connection successful
+[2025-08-29 14:42:58] Table 'lodge' exists
+[2025-08-29 14:42:58] Table 'booking' exists
+[2025-08-29 14:42:58] Raw input: {"locationUid":"12","checkIn":"2025-08-31","checkOut":"2025-09-02","guests":"1"}
+[2025-08-29 14:42:58] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 14:42:58] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.checkIn' in 'where clause'
+[2025-08-29 15:07:17] Database connection successful
+[2025-08-29 15:07:17] Table 'lodge' exists
+[2025-08-29 15:07:17] Table 'booking' exists
+[2025-08-29 15:07:17] Raw input: {"locationUid":"12","checkIn":"2025-08-31","checkOut":"2025-09-01","guests":"1"}
+[2025-08-29 15:07:17] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 1
+[2025-08-29 15:07:17] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.checkIn' in 'where clause'
+[2025-08-29 15:11:16] Database connection successful
+[2025-08-29 15:11:16] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1, rooms: 
+[2025-08-29 15:11:33] Database connection successful
+[2025-08-29 15:11:33] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1, rooms: 
+[2025-08-29 15:11:35] Database connection successful
+[2025-08-29 15:11:35] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1, rooms: 
+[2025-08-29 15:32:26] Database connection successful
+[2025-08-29 15:32:26] Input received - locationUid: 16, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1, rooms: 
+[2025-08-29 15:32:33] Database connection successful
+[2025-08-29 15:32:33] Input received - locationUid: 16, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1, rooms: 
+[2025-08-29 15:33:01] Database connection successful
+[2025-08-29 15:33:01] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1, rooms: 
+[2025-08-29 15:49:13] Database connection successful
+[2025-08-29 15:49:13] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 1
+[2025-08-29 17:07:50] Database connection successful
+[2025-08-29 17:07:50] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 17:07:50] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:08:20] Database connection successful
+[2025-08-29 17:08:20] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 17:08:20] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:11:08] Database connection successful
+[2025-08-29 17:11:08] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 17:11:08] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:12:48] Database connection successful
+[2025-08-29 17:12:48] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 17:12:48] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:13:52] Database connection successful
+[2025-08-29 17:13:52] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 1
+[2025-08-29 17:13:52] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:15:59] Database connection successful
+[2025-08-29 17:15:59] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 1
+[2025-08-29 17:15:59] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:16:04] Database connection successful
+[2025-08-29 17:16:04] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 2
+[2025-08-29 17:16:04] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:20:01] Database connection successful
+[2025-08-29 17:20:01] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-09, guests: 1
+[2025-08-29 17:20:01] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:20:03] Database connection successful
+[2025-08-29 17:20:03] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-09, guests: 1
+[2025-08-29 17:20:03] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:20:04] Database connection successful
+[2025-08-29 17:20:04] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-09, guests: 1
+[2025-08-29 17:20:04] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:22:52] Database connection successful
+[2025-08-29 17:22:52] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 1
+[2025-08-29 17:22:52] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:24:57] Database connection successful
+[2025-08-29 17:24:57] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 1
+[2025-08-29 17:24:57] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:25:34] Database connection successful
+[2025-08-29 17:25:34] Input received - locationUid: 12, checkIn: 2025-08-30, checkOut: 2025-08-31, guests: 1
+[2025-08-29 17:25:34] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:27:48] Database connection successful
+[2025-08-29 17:27:48] Input received - locationUid: 12, checkIn: 2025-08-29, checkOut: 2025-08-31, guests: 1
+[2025-08-29 17:27:48] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:27:50] Database connection successful
+[2025-08-29 17:27:50] Input received - locationUid: 12, checkIn: 2025-08-29, checkOut: 2025-08-31, guests: 1
+[2025-08-29 17:27:50] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:28:11] Database connection successful
+[2025-08-29 17:28:11] Input received - locationUid: 12, checkIn: 2025-08-30, checkOut: 2025-08-31, guests: 1
+[2025-08-29 17:28:11] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:36:20] Database connection successful
+[2025-08-29 17:36:20] Input received - locationUid: 12, checkIn: 2025-08-30, checkOut: 2025-08-31, guests: 1
+[2025-08-29 17:36:20] Error: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-08-29 17:39:40] Database connection successful
+[2025-08-29 17:39:40] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 1
+[2025-08-29 17:40:25] Database connection successful
+[2025-08-29 17:40:25] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 17:42:52] Database connection successful
+[2025-08-29 17:42:52] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 1
+[2025-08-29 17:44:08] Database connection successful
+[2025-08-29 17:44:08] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 1
+[2025-08-29 17:44:48] Database connection successful
+[2025-08-29 17:44:57] Database connection successful
+[2025-08-29 17:44:57] Database connection successful
+[2025-08-29 17:44:52] Database connection successful
+[2025-08-29 17:45:01] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 2
+[2025-08-29 17:45:01] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 2
+[2025-08-29 17:45:01] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 2
+[2025-08-29 17:44:53] Database connection successful
+[2025-08-29 17:44:49] Database connection successful
+[2025-08-29 17:45:01] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 2
+[2025-08-29 17:45:01] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 2
+[2025-08-29 17:45:01] Database connection successful
+[2025-08-29 17:45:01] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 2
+[2025-08-29 17:45:01] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-01, guests: 2
+[2025-08-29 17:48:40] Database connection successful
+[2025-08-29 17:48:40] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 17:49:02] Database connection successful
+[2025-08-29 17:49:02] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 17:53:04] Database connection successful
+[2025-08-29 17:53:04] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 17:53:06] Database connection successful
+[2025-08-29 17:53:06] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 17:55:20] Database connection successful
+[2025-08-29 17:55:20] Input received - locationUid: 12, checkIn: 2025-08-31, checkOut: 2025-09-02, guests: 1
+[2025-08-29 18:00:45] Database connection successful
+[2025-08-29 18:00:45] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:00:49] Database connection successful
+[2025-08-29 18:00:49] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:01:49] Database connection successful
+[2025-08-29 18:01:49] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:10:13] Database connection successful
+[2025-08-29 18:10:13] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:10:16] Database connection successful
+[2025-08-29 18:10:16] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:10:18] Database connection successful
+[2025-08-29 18:10:18] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:12:41] Database connection successful
+[2025-08-29 18:12:41] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:12:42] Database connection successful
+[2025-08-29 18:12:42] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:12:45] Database connection successful
+[2025-08-29 18:12:45] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:15:16] Database connection successful
+[2025-08-29 18:15:16] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:15:19] Database connection successful
+[2025-08-29 18:15:19] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:18:34] Database connection successful
+[2025-08-29 18:18:34] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:18:37] Database connection successful
+[2025-08-29 18:18:37] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:18:41] Database connection successful
+[2025-08-29 18:18:41] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:40:23] Database connection successful
+[2025-08-29 18:40:23] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:40:30] Database connection successful
+[2025-08-29 18:40:30] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-29 18:40:59] Database connection successful
+[2025-08-29 18:40:59] Input received - locationUid: 12, checkIn: 30 August, 2025, checkOut: 03 September, 2025, guests: 2
+[2025-08-31 00:37:20] Database connection successful
+[2025-08-31 00:37:20] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-08-31 00:37:25] Database connection successful
+[2025-08-31 00:37:25] Input received - locationUid: 12, checkIn: 31 August, 2025, checkOut: 01 September, 2025, guests: 2
+[2025-09-01 06:11:53] Database connection successful
+[2025-09-01 06:11:53] Input received - locationUid: 12, checkIn: 02 September, 2025, checkOut: 21 September, 2025, guests: 2
+[2025-09-01 08:25:21] Database connection successful
+[2025-09-01 08:25:21] Input received - locationUid: 12, checkIn: 01 September, 2025, checkOut: 02 September, 2025, guests: 2
+[2025-09-01 08:27:26] Database connection successful
+[2025-09-01 08:27:26] Input received - locationUid: '12', checkIn: '01 September, 2025', checkOut: '02 September, 2025', guests: '2'
+[2025-09-01 08:27:26] Invalid date format or invalid date - checkIn: '01 September, 2025', checkOut: '02 September, 2025'
+[2025-09-01 08:38:55] Database connection successful
+[2025-09-01 08:38:55] Input received - locationUid: '12', checkIn: '01 September, 2025', checkOut: '02 September, 2025', guests: '2'
+[2025-09-01 08:38:55] Invalid date format or invalid date - checkIn: '01 September, 2025', checkOut: '02 September, 2025'
+[2025-09-01 08:40:09] Database connection successful
+[2025-09-01 08:40:09] Input received - locationUid: '12', checkIn: '01 September, 2025', checkOut: '08 September, 2025', guests: '2'
+[2025-09-01 08:40:09] Invalid date format or invalid date - checkIn: '01 September, 2025', checkOut: '08 September, 2025'
+[2025-09-01 08:47:03] Database connection successful
+[2025-09-01 08:47:03] Input received - locationUid: '12', checkIn: '02 September, 2025', checkOut: '08 September, 2025', guests: '2'
+[2025-09-01 08:47:03] Invalid date format or invalid date - checkIn: '02 September, 2025', checkOut: '08 September, 2025'
+[2025-09-01 09:02:37] Database connection successful
+[2025-09-01 09:02:37] Input received - locationUid: '', checkIn: '', checkOut: '', guests: ''
+[2025-09-01 09:16:55] Database connection successful
+[2025-09-01 09:16:55] Input received - locationUid: '', checkIn: '', checkOut: '', guests: ''
+[2025-09-01 09:17:12] Database connection successful
+[2025-09-01 09:17:12] Input received - locationUid: '', checkIn: '', checkOut: '', guests: ''
+[2025-09-01 10:32:01] Database connection successful
+[2025-09-01 10:32:01] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-05, guests: 1
+[2025-09-01 10:35:16] Database connection successful
+[2025-09-01 10:35:16] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 10:53:56] Database connection successful
+[2025-09-01 10:53:56] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 11:02:36] Database connection successful
+[2025-09-01 11:02:36] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 11:09:17] Database connection successful
+[2025-09-01 11:09:17] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 11:11:48] Database connection successful
+[2025-09-01 11:11:48] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-03, guests: 1
+[2025-09-01 11:58:54] Database connection successful
+[2025-09-01 11:58:54] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-03, guests: 1
+[2025-09-01 13:17:43] Database connection successful
+[2025-09-01 13:17:43] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 13:26:04] Database connection successful
+[2025-09-01 13:26:04] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 13:34:37] Database connection successful
+[2025-09-01 13:34:37] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 13:40:32] Database connection successful
+[2025-09-01 13:40:32] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 13:42:28] Database connection successful
+[2025-09-01 13:42:28] Input received - locationUid: 16, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 13:45:59] Database connection successful
+[2025-09-01 13:45:59] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 13:48:54] Database connection successful
+[2025-09-01 13:48:54] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 14:19:42] Database connection successful
+[2025-09-01 14:19:42] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 14:42:48] Database connection successful
+[2025-09-01 14:42:48] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-03, guests: 1
+[2025-09-01 14:47:39] Database connection successful
+[2025-09-01 14:47:39] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-03, guests: 1
+[2025-09-01 14:54:34] Database connection successful
+[2025-09-01 14:54:34] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 15:17:01] Database connection successful
+[2025-09-01 15:17:01] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 15:22:21] Database connection successful
+[2025-09-01 15:22:21] Input received - locationUid: 12, checkIn: 2025-09-03, checkOut: 2025-09-05, guests: 1
+[2025-09-01 15:32:27] Database connection successful
+[2025-09-01 15:32:27] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-03, guests: 1
+[2025-09-01 15:36:08] Database connection successful
+[2025-09-01 15:36:08] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-11, guests: 1
+[2025-09-01 15:40:33] Database connection successful
+[2025-09-01 15:40:33] Input received - locationUid: 12, checkIn: 2025-09-03, checkOut: 2025-09-05, guests: 1
+[2025-09-01 15:41:59] Database connection successful
+[2025-09-01 15:41:59] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-05, guests: 1
+[2025-09-01 16:10:51] Database connection successful
+[2025-09-01 16:10:51] Input received - locationUid: 12, checkIn: 2025-09-03, checkOut: 2025-09-06, guests: 1
+[2025-09-01 16:11:12] Database connection successful
+[2025-09-01 16:11:12] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 16:11:42] Database connection successful
+[2025-09-01 16:11:42] Input received - locationUid: 12, checkIn: 2025-09-03, checkOut: 2025-09-05, guests: 1
+[2025-09-01 16:18:59] Database connection successful
+[2025-09-01 16:18:59] Input received - locationUid: 12, checkIn: 2025-09-03, checkOut: 2025-09-11, guests: 1
+[2025-09-01 16:19:36] Database connection successful
+[2025-09-01 16:19:36] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 16:22:49] Database connection successful
+[2025-09-01 16:22:49] Input received - locationUid: 12, checkIn: 2025-09-01, checkOut: 2025-09-02, guests: 1
+[2025-09-01 16:31:07] Database connection successful
+[2025-09-01 16:31:07] Input received - locationUid: 12, checkIn: 2025-09-01, checkOut: 2025-09-02, guests: 1
+[2025-09-01 16:31:48] Database connection successful
+[2025-09-01 16:31:48] Input received - locationUid: 12, checkIn: 2025-09-01, checkOut: 2025-09-02, guests: 1
+[2025-09-01 16:40:40] Database connection successful
+[2025-09-01 16:40:40] Input received - locationUid: 12, checkIn: 2025-09-01, checkOut: 2025-09-03, guests: 1
+[2025-09-01 16:41:47] Database connection successful
+[2025-09-01 16:41:47] Input received - locationUid: 12, checkIn: 2025-09-01, checkOut: 2025-09-03, guests: 1
+[2025-09-01 16:46:02] Database connection successful
+[2025-09-01 16:46:02] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-04, guests: 1
+[2025-09-01 16:49:26] Database connection successful
+[2025-09-01 16:49:26] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-05, guests: 1
+[2025-09-01 17:51:50] Database connection successful
+[2025-09-01 17:51:50] Input received - locationUid: 12, checkIn: 2025-09-02, checkOut: 2025-09-05, guests: 1
+[2025-09-01 17:56:17] Database connection successful
+[2025-09-01 17:56:17] Input received - locationUid: 12, checkIn: 2025-09-01, checkOut: 2025-09-05, guests: 1
+[2025-09-01 17:58:07] Database connection successful
+[2025-09-01 17:58:07] Input received - locationUid: 12, checkIn: 2025-09-01, checkOut: 2025-09-03, guests: 1
+[2025-09-01 18:00:57] Database connection successful
+[2025-09-01 18:00:57] Input received - locationUid: 12, checkIn: 2025-09-01, checkOut: 2025-09-03, guests: 1
+[2025-09-01 18:04:47] Database connection successful
+[2025-09-01 18:04:47] Input received - locationUid: 12, checkIn: 2025-09-01, checkOut: 2025-09-04, guests: 1
+[2025-09-01 18:05:00] Database connection successful
+[2025-09-01 18:05:00] Input received - locationUid: 12, checkIn: 2025-09-01, checkOut: 2025-09-04, guests: 1
+[2025-09-02 11:20:00] Database connection successful
+[2025-09-02 11:20:00] Input received - locationUid: 12, checkIn: 2025-09-03, checkOut: 2025-09-04, guests: 1
+[2025-09-02 11:22:16] Database connection successful
+[2025-09-02 11:22:16] Input received - locationUid: 12, checkIn: 2025-09-03, checkOut: 2025-09-05, guests: 1
+[2025-09-02 11:24:30] Database connection successful
+[2025-09-02 11:24:30] Input received - locationUid: 12, checkIn: 2025-09-03, checkOut: 2025-09-04, guests: 1
+[2025-09-02 11:30:13] Database connection successful
+[2025-09-02 11:30:13] Input received - locationUid: 12, checkIn: 2025-09-03, checkOut: 2025-09-05, guests: 1
+[2025-09-02 12:40:12] Database connection successful
+[2025-09-02 12:40:12] Input received - locationUid: Array, checkIn: 2025-09-03, checkOut: 2025-09-13, guests: 1
+[2025-09-02 12:40:18] Database connection successful
+[2025-09-02 12:40:18] Input received - locationUid: Array, checkIn: 2025-09-03, checkOut: 2025-09-13, guests: 1

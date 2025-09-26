@@ -1,0 +1,430 @@
+Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => NYIGO
+    [contact] => 0765435655
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [district] => 8
+    [lodge_description] => best
+    [rooms] => 30
+)
+2025-08-28 09:54:14 - POST: Array
+(
+    [first_name] => VALENTINE
+    [last_name] => MBANDI
+    [username] => MR VEE
+    [contact] => 0673037387
+    [email] => nicasvalentine@gmail.com
+    [password] => 123
+    [confirm_password] => 123
+    [lodge_name] => HAIKA LODGE 
+    [location] => Ubungo
+    [district] => 12
+    [lodge_description] => good
+    [rooms] => 25
+)
+
+2025-08-28 09:55:26 - POST: Array
+(
+    [first_name] => VALENTINE
+    [last_name] => MBANDI
+    [username] => MR VEE
+    [contact] => 0673037387
+    [email] => nicasvalentine@gmail.com
+    [password] => 123
+    [confirm_password] => 123
+    [lodge_name] => HAIKA LODGE
+    [location] => Ubungo
+    [district] => 12
+    [lodge_description] => good
+    [rooms] => 25
+)
+
+2025-08-28 09:56:05 - POST: Array
+(
+    [first_name] => VALENTINE
+    [last_name] => MBANDI
+    [username] => MR VEE
+    [contact] => 0673037387
+    [email] => nicasvalentine@gmail.com
+    [password] => 123
+    [confirm_password] => 123
+    [lodge_name] => HAIKA LODGE
+    [location] => Ubungo
+    [district] => 12
+    [lodge_description] => good
+    [rooms] => 25
+)
+
+2025-08-28 10:00:24 - POST: Array
+(
+    [first_name] => VALENTINE
+    [last_name] => MBANDI
+    [username] => MR VEE
+    [contact] => 0673037387
+    [email] => nicasvalentine@gmail.com
+    [password] => 123
+    [confirm_password] => 123
+    [lodge_name] => HAIKA LODGE
+    [location] => Ubungo
+    [district] => 12
+    [lodge_description] => good
+    [rooms] => 25
+)
+
+2025-08-28 10:01:40 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:01:56 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:03:50 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:03:52 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:11:06 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:11:10 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:11:20 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:12:05 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:13:01 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:13:07 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:16:21 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:16:26 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:16:29 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:16:33 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => best
+    [rooms] => 30
+)
+
+2025-08-28 10:21:28 - POST: Array
+(
+    [first_name] => VALENTINE
+    [last_name] => MBANDI
+    [username] => MR VEE
+    [contact] => 0673037387
+    [email] => nicasvalentine@gmail.com
+    [password] => 123
+    [confirm_password] => 123
+    [lodge_name] => HAIKA LODGE 
+    [location] => Ubungo
+    [district] => 12
+    [lodge_description] => Quality lodge 
+    [rooms] => 25
+)
+
+2025-08-28 10:24:43 - POST: Array
+(
+    [first_name] => VALENTINE
+    [last_name] => MBANDI
+    [username] => MR VEE
+    [contact] => 0673037387
+    [email] => nicasvalentine@gmail.com
+    [password] => 123
+    [confirm_password] => 123
+    [lodge_name] => HAIKA LODGE 
+    [location] => Ubungo
+    [district] => 12
+    [lodge_description] => Quality lodge 
+    [rooms] => 25
+)
+
+2025-08-28 10:25:48 - POST: Array
+(
+    [first_name] => BARAKA
+    [last_name] => NYIGO
+    [username] => BARACK
+    [contact] => 0655434555
+    [email] => barakanyigo@gmail.com
+    [password] => 4567
+    [confirm_password] => 4567
+    [lodge_name] => JACKPOINT LODGE
+    [location] => Dodoma City
+    [district] => 16
+    [lodge_description] => The Best Lodge
+    [rooms] => 30
+)
+
+2025-08-28 11:05:46 - POST: Array
+(
+    [first_name] => EDGAR
+    [last_name] => CHARLES
+    [username] => EDGAR
+    [contact] => 0789768785
+    [email] => edgarcharles@gmail.com
+    [password] => qwe
+    [confirm_password] => qwe
+    [lodge_name] => MEREMETA 
+    [location] => Ubungo
+    [district] => 12
+    [lodge_description] => Good
+    [rooms] => 20
+)
+
+2025-09-08 17:50:23 - POST: Array
+(
+    [first_name] => DANIEL
+    [last_name] => MANASE
+    [username] => DMK
+    [contact] => 0765456575
+    [email] => danielmanase@gmail.com
+    [password] => asdf
+    [confirm_password] => asdf
+    [lodge_name] => BUSHI LODGE 
+    [location] => Magu
+    [district] => 97
+    [lodge_description] => OUR SERVICES ARE THE BEST
+    [rooms] => 30
+)
+
+2025-09-08 17:53:13 - POST: Array
+(
+    [first_name] => DANIEL
+    [last_name] => MANASE
+    [username] => DMK
+    [contact] => 0765456575
+    [email] => danielmanase@gmail.com
+    [password] => asdf
+    [confirm_password] => asdf
+    [lodge_name] => BUSHI LODGE 
+    [location] => Magu
+    [district] => 97
+    [lodge_description] => OUR SERVICES ARE THE BEST
+    [rooms] => 30
+)
+
+2025-09-08 17:56:30 - POST: Array
+(
+    [first_name] => BRAMSIDEN
+    [last_name] => SICHONE
+    [username] => BRAM
+    [contact] => 0657897654
+    [email] => bramsidensichone@gmail.com
+    [password] => 3456
+    [confirm_password] => 3456
+    [lodge_name] => FIREFLY LODGE 
+    [location] => Bagamoyo
+    [district] => 112
+    [lodge_description] => THE BEST 
+    [rooms] => 25
+)
+
+2025-09-09 12:35:41 - POST: Array
+(
+    [first_name] => BRIAN
+    [last_name] => MWAMBETE
+    [username] => BRIANO
+    [contact] => 0765456789
+    [email] => brianmwambete@gmail.com
+    [password] => 12345
+    [confirm_password] => 12345
+    [lodge_name] => TM DAMAGE LODGE 
+    [location] => Arusha City
+    [district] => 1
+    [lodge_description] => THE BEST 
+    [rooms] => 35
+)
+
